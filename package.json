@@ -1,0 +1,44 @@
+{
+  "name": "smart-health-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "apexcharts": "^4.7.0",
+    "axios": "^1.12.1",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.544.0",
+    "react": "^18.3.1",
+    "react-apexcharts": "^1.7.0",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.9.4",
+    "react-scripts": "^0.0.0",
+    "recharts": "^3.2.1",
+    "remixicon": "^4.7.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "dev": "vite"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "vite": "^7.1.9"
+  }
+}

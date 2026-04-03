@@ -1,0 +1,68 @@
+      {/* ✅ HEADER */}
+      <header
+        style={{
+          backgroundColor: "#1e3a8a",
+          color: "#fff",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          padding: "1rem 2rem",
+          boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
+        }}
+      >
+          <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+    <i className="ri-global-line" style={{ fontSize: "1.5rem" }}></i>
+    <h2 style={{ fontWeight: "600" }}>Smart Health Surveillance</h2>
+  </div>
+  
+  <div style={{ display: "flex", gap: "1.5rem" }}>
+    <i className="ri-notification-3-line" style={{ fontSize: "1.5rem", cursor: "pointer" }}></i>
+    <i className="ri-user-3-line" style={{ fontSize: "1.5rem", cursor: "pointer" }}></i>
+  </div>
+
+      </header>
+
+
+            {/* ✅ Floating “Ask Assistant” Button */}
+      <button
+        onClick={() => navigate("/chatbot")}
+        style={{
+          position: "fixed",
+          bottom: "30px",
+          right: "30px",
+          backgroundColor: "#7c3aed",
+          color: "#fff",
+          border: "none",
+          borderRadius: "50px",
+          padding: "0.8rem 1.6rem",
+          boxShadow: "0 4px 12px rgba(0,0,0,0.3)",
+          cursor: "pointer",
+          fontWeight: "600",
+          fontSize: "1rem",
+        }}
+      >
+        💬 Ask Your AI Assistant
+      </button>
+
+
+            {/* ✅ FOOTER */}
+      <footer
+        style={{
+          textAlign: "center",
+          padding: "1rem",
+          backgroundColor: "#1e3a8a",
+          color: "#fff",
+          fontSize: "0.9rem",
+        }}
+      >
+       
+        © 2025 Smart Health Surveillance Dashboard | Designed for Public Health Monitoring
+      </footer>
+
+       {/* Faint Map Background (optional image in public folder) */}
+        <img
+          src="/map1.png"
+          alt=""
+          className="absolute opacity-80 right-0 top-0 w-full h-full object-cover"
+        />
+      </section>

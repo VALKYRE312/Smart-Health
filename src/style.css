@@ -1,0 +1,18 @@
+
+@import url(https://fonts.googleapis.com/css2?family=Lato&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Open+Sans&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined);
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fix Tailwind wiping Remixicon icons */
+i[class^="ri-"]::before,
+i[class*=" ri-"]::before {
+  content: unset !important; /* Let Remixicon’s own content render */
+  font-family: "remixicon" !important;
+  font-style: normal !important;
+  line-height: 1;
+  display: inline-block;
+}
